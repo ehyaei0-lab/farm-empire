@@ -1,4 +1,4 @@
-import { createCoopState } from '../systems/chickens';
+import { createCoopState } from '../config/chickens';
 import type { SaveEnvelope } from './types';
 
 export const CURRENT_SCHEMA_VERSION = 3;

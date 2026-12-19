@@ -44,7 +44,7 @@ describe('grid-based building placement', () => {
     expect(buildBuilding(state, 'field', free.x, free.y, TEST_NOW).state?.player.moneyCents).toBe(
       state.player.moneyCents - BUILDING_DEFS.field.costCents,
     );
-    expect(canPlaceBuilding(state, 'field', free.x, free.y).ok).toBe(false);
+    expect(canPlaceBuilding(outcome.state, 'field', free.x, free.y).ok).toBe(false);
   });
 
   it('does not charge or place when validation fails', () => {
