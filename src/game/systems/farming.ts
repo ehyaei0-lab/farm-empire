@@ -4,7 +4,7 @@ import { getCropDef as getDef } from '../config/crops';
 import { formatMoney } from './economy';
 import { debit } from './economy';
 import { addItems, canStore } from './inventory';
-import type { CropId, GameState, ItemId, PlacedCrop } from '../core/types';
+import type { CropId, GameState, ItemId, PlantedCrop } from '../core/types';
 import type { CropDef } from '../config/crops';
 
 export type CropVisualStage = 1 | 2 | 3 | 4;

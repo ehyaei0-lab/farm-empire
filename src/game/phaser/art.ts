@@ -49,6 +49,7 @@ interface BuildingArtSpec {
  * centre at (160, 220); these values drive walls, roofs and selection hit areas.
  */
 export const BUILDING_ART: Record<BuildingTypeId, BuildingArtSpec> = {
+  field: { rx: 88, ry: 44, wallH: 0, roofH: 0 },
   farmhouse: { rx: 82, ry: 41, wallH: 58, roofH: 60 },
   barn: { rx: 98, ry: 49, wallH: 58, roofH: 72 },
   warehouse: { rx: 98, ry: 49, wallH: 62, roofH: 70 },
