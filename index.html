@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#203a22" />
+    <meta name="description" content="Farm Empire — build a thriving isometric farming and industrial empire." />
+    <title>Farm Empire</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html,
+      body,
+      #root {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+        background: #1e3a2a;
+      }
+      .boot-screen {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        background: radial-gradient(circle at 50% 35%, #4e7c45 0%, #264a31 55%, #14281d 100%);
+        color: #fff7dd;
+        font-family: 'Fredoka', 'Nunito', system-ui, sans-serif;
+        text-align: center;
+        padding: 24px;
+      }
+      .boot-screen h1 {
+        margin: 0;
+        font-size: clamp(32px, 8vw, 58px);
+        letter-spacing: 0.06em;
+        text-shadow: 0 4px 0 rgba(0, 0, 0, 0.28);
+      }
+      .boot-screen p {
+        margin: 0;
+        font-family: 'Nunito', system-ui, sans-serif;
+        opacity: 0.85;
+      }
+      .boot-spinner {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        border: 4px solid rgba(255, 255, 255, 0.22);
+        border-top-color: #ffd166;
+        animation: boot-spin 0.9s linear infinite;
+      }
+      @keyframes boot-spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-B8dpaE-s.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DGETOgWy.css">
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot-screen">
+        <h1>FARM EMPIRE</h1>
+        <div class="boot-spinner" aria-hidden="true"></div>
+        <p>Preparing your fields…</p>
+      </div>
+    </div>
+  </body>
+</html>
